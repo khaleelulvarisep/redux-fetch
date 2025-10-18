@@ -1,7 +1,7 @@
 import {createSlice} from '@reduxjs/toolkit'
 import { createAsyncThunk } from '@reduxjs/toolkit'
 export const fetchUser=createAsyncThunk('user/fetch',async ()=>{
-    const res=await fetch('http://localhost:5000/users/c322');
+    const res=await fetch('https://jsonplaceholder.typicode.com/users/1');
     return res.json();
 })
 const userSlice=createSlice({
